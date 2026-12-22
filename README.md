@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./papernotes-rain.svg" alt="Falling letters" width="100%">
+</p>
+
 <div align="center">
 
 # 📝 PaperNotes
